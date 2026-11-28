@@ -57,7 +57,5 @@ The model has limited contextual understanding because it relies on word-based T
 - Enhance contextual understanding.
 
 <img width="1893" height="920" alt="image" src="https://github.com/user-attachments/assets/c5f5403e-d8a4-4593-8435-37668c372b5c" />
-
-
-
+<img width="1910" height="908" alt="Screenshot 2026-11-29 013501" src="https://github.com/user-attachments/assets/f12d3d06-d0e9-4e5c-9d8a-e9563d46cd76" />
 
