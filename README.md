@@ -1,21 +1,57 @@
-# Emotion Detection using Machine Learning
+# Emotion Detection Using Machine Learning
 
-A text classifier that predicts one of six emotions (joy, sadness, anger, fear, love, surprise) from a sentence, with a Streamlit web app.
+A machine learning project that predicts emotions from text using Natural Language Processing (NLP).
 
-## Model
-- Text cleaning: lowercase, remove punctuation, numbers and stopwords
-- Compared Naive Bayes (Bag of Words), Naive Bayes (TF-IDF) and Logistic Regression (TF-IDF) using 5-fold cross-validation
-- Best model: Logistic Regression + TF-IDF, about 88% test accuracy
+## Emotions Detected
+- Joy
+- Sadness
+- Anger
+- Fear
+- Love
+- Surprise
 
-## Run it
+## Models Used
+1. Naive Bayes (Bag of Words)
+2. Naive Bayes (TF-IDF)
+3. Logistic Regression (TF-IDF)
+
+**Best Model:** Logistic Regression with TF-IDF
+
+**Test Accuracy:** Approximately 88%
+
+## Technologies
+Python, Pandas, NumPy, Scikit-learn, NLTK, Streamlit.
+
+## Features
+- Text preprocessing
+- Emotion classification
+- Model comparison using 5-fold cross-validation
+- Interactive Streamlit web application
+
+## Run the Project
+
+Install dependencies:
+
+```bash
 pip install -r requirements.txt
-streamlit run streamlit_app.py
+```
 
-## Files
-- `emotion detection ml.ipynb`: data exploration, training and evaluation
-- `streamlit_app.py`: web app
-- `*.pkl`: saved model, label encoder and model info
-- `train.txt`: dataset
+Run the application:
+
+```bash
+streamlit run streamlit_app.py
+```
+
+## Project Files
+- `emotion detection ml.ipynb` – Model training and evaluation
+- `streamlit_app.py` – Streamlit application
+- `train.txt` – Dataset
+- `*.pkl` – Saved model files
 
 ## Limitations
-The model counts words and ignores word order, so it struggles with sentences that change direction partway through, and it is weak at detecting "love".
+The model has limited contextual understanding because it relies on word-based TF-IDF features. It may struggle with sarcasm, changing sentence meaning, and identifying love.
+
+## Future Improvements
+- Implement advanced NLP models.
+- Improve emotion classification accuracy.
+- Enhance contextual understanding.
