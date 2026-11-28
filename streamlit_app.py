@@ -18,7 +18,6 @@ def load_artifacts():
 model, label_encoder = load_artifacts()
 
 
-# Same cleaning that was used during training:
 # lowercase -> remove punctuation -> remove digits -> remove non-ASCII.
 def clean_text(text: str) -> str:
     text = text.lower()
@@ -34,8 +33,6 @@ def predict_sorted(text: str):
     labels = label_encoder.inverse_transform(model.classes_)
     return sorted(zip(labels, probs), key=lambda x: x[1], reverse=True)
 
-
-# One screen, no scrolling
 st.markdown(
     """
     <style>
