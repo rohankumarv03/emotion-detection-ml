@@ -1,2 +1,9 @@
+pandas
+numpy
+scikit-learn
+nltk
 streamlit
-scikit-learn==1.7.2
+matplotlib
+seaborn
+jupyter
+
