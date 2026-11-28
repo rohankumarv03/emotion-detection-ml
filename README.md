@@ -55,3 +55,9 @@ The model has limited contextual understanding because it relies on word-based T
 - Implement advanced NLP models.
 - Improve emotion classification accuracy.
 - Enhance contextual understanding.
+
+<img width="1893" height="920" alt="image" src="https://github.com/user-attachments/assets/c5f5403e-d8a4-4593-8435-37668c372b5c" />
+
+
+
+
